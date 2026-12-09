@@ -1,17 +1,17 @@
 class Wxkit < Formula
   desc "Cross-platform local read-only WeChat 4.x CLI (contacts, sessions, messages, emojis)"
   homepage "https://github.com/liusheng22/wxkit"
-  version "0.6.0"
+  version "0.7.1"
   license "MIT"
 
   on_arm do
-    url "https://github.com/liusheng22/wxkit/releases/download/v0.6.0/wxkit-aarch64-apple-darwin.tar.gz"
-    sha256 "cb76009b499dbe43c8a3866b4c3efed7cd74587618e179304619b9296433c70c"
+    url "https://github.com/liusheng22/wxkit/releases/download/v0.7.1/wxkit-aarch64-apple-darwin.tar.gz"
+    sha256 "ecd99d16f724ceb1bf6dddd33728e04ffa5270b24e89eb209c8aa615be065a45"
   end
 
   on_intel do
-    url "https://github.com/liusheng22/wxkit/releases/download/v0.6.0/wxkit-x86_64-apple-darwin.tar.gz"
-    sha256 "fd7eaecdc4b516bc21d61cc8a89d3a70f972cdf56957fe8bb71ea8cb8bd09099"
+    url "https://github.com/liusheng22/wxkit/releases/download/v0.7.1/wxkit-x86_64-apple-darwin.tar.gz"
+    sha256 "ee69990173e383881acc2f03a8ae190216edd6e5eacd1a1438058a770ac066c1"
   end
 
   def install
