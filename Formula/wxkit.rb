@@ -1,17 +1,17 @@
 class Wxkit < Formula
   desc "WeChat toolkit for AI agents and the command line"
   homepage "https://github.com/liusheng22/wxkit"
-  version "0.10.2"
+  version "0.11.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/liusheng22/wxkit/releases/download/v0.10.2/wxkit-aarch64-apple-darwin.tar.gz"
-    sha256 "d6f1054899fd67059ca1dcce92c1c4507bc8a183f099a0ef070eb069dc4e2086"
+    url "https://github.com/liusheng22/wxkit/releases/download/v0.11.0/wxkit-aarch64-apple-darwin.tar.gz"
+    sha256 "cb267e723105f3ca68c6b053153aefb5e916b53ba6b7d2dae7743701be59090b"
   end
 
   on_intel do
-    url "https://github.com/liusheng22/wxkit/releases/download/v0.10.2/wxkit-x86_64-apple-darwin.tar.gz"
-    sha256 "6ef4bd964b922d1cd04d5885f47ff5c962f2d31464ef76d160c6114f64910ae2"
+    url "https://github.com/liusheng22/wxkit/releases/download/v0.11.0/wxkit-x86_64-apple-darwin.tar.gz"
+    sha256 "c7d0a1f1d99b14b2765632083b718dd7ee742379418654c464185a91bb85a1aa"
   end
 
   def install
